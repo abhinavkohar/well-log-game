@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay Zone: A Game That Teaches You to Read Well Logs</title>
+<meta name="author" content="Abhinav Kohar">
+<meta name="description" content="Learn well log analysis by playing. Four short lessons on gamma ray, resistivity, density and neutron logs, then wells to call against a neural network.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://abhinavkohar.github.io/well-log-game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abhinav Kohar">
+<meta property="og:url" content="https://abhinavkohar.github.io/well-log-game/">
+<meta property="og:title" content="Pay zone: a game that teaches you to read a well log">
+<meta property="og:description" content="Four short lessons, then find more oil than a neural network does. Free, in your browser.">
+<meta property="og:image" content="https://abhinavkohar.github.io/blog/well-log-analysis-game/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A well log beside the words Read a well log before your model does">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232446e0' d='M0 0h32v32H0z'/%3E%3Ccircle cx='16' cy='16' r='7.5' fill='%2316289a' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/files/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["VideoGame","LearningResource"],"name":"Pay zone","description":"A browser game that teaches well log analysis with gamma ray, resistivity, density and neutron logs.","url":"https://abhinavkohar.github.io/well-log-game/","learningResourceType":"Game","teaches":"Well log analysis","educationalLevel":"Beginner","gamePlatform":"Web browser","isAccessibleForFree":true,"inLanguage":"en","author":{"@type":"Person","@id":"https://abhinavkohar.github.io/#abhinav-kohar","name":"Abhinav Kohar","url":"https://abhinavkohar.github.io/"}}
+</script>
+</head>
+<body>
+<header>
+<a class="home" href="https://abhinavkohar.github.io/">Abhinav Kohar</a>
+<nav aria-label="Lessons and wells"><a href="#sand">Sand</a><a href="#oil">Oil</a><a href="#room">Room</a><a href="#water">Water</a><a href="#wells">Wells</a></nav>
+</header>
+
+<main>
+<section class="step" data-step="start">
+<div class="brief">
+<h1>Pay zone</h1>
+<p class="dek">Learn to read a well log, then find more oil than a neural network does.</p>
+<p>A pay zone is a stretch of rock that will give you oil or gas. You find it from a few curves, drawn by tools on their way up the well.</p>
+<p class="act"><a class="go" href="#sand">Start with the gamma ray</a> <a href="#wells">Skip to the wells</a></p>
+</div>
+<figure class="log"><svg role="img"></svg><div class="over"></div></figure>
+</section>
+
+<section class="step" data-step="sand" hidden>
+<div class="brief">
+<h1 class="task">Find the sand</h1>
+<p>This curve counts the gamma rays that rock gives off. Shale gives off many, because its clay holds potassium and thorium. Clean sand gives off few, and sand is where oil has room to sit.</p>
+<p><b>Tap the four sands.</b></p>
+</div>
+<div class="desk"><p class="say" role="status"></p><p class="act"><button class="go" type="button">Check</button></p></div>
+</section>
+
+<section class="step" data-step="oil" hidden>
+<div class="brief">
+<h1 class="task">Find the oil</h1>
+<p>The second tool sends electric current into the rock. Salt water carries it and oil blocks it, so oil pushes this curve to the right. Shale stays low, because clay carries current too.</p>
+<p>Look for sand first, then for high resistivity inside it.</p>
+<p><b>Tap the two places that hold oil.</b></p>
+</div>
+<div class="desk"><p class="say" role="status"></p><p class="act"><button class="go" type="button">Check</button></p></div>
+</section>
+
+<section class="step" data-step="room" hidden>
+<div class="brief">
+<h1 class="task">Check for room</h1>
+<p>Rock with no pores blocks current too, so high resistivity can fool you. Density and neutron tools measure the room inside the rock. Both lines move left when there is more of it.</p>
+<p>In a sand full of liquid the two lines run together. Gas makes them cross, and shale pushes them apart the other way. Solid rock keeps both at the right.</p>
+<p><b>Name the three marked beds.</b></p>
+</div>
+<div class="desk">
+<div class="names"></div>
+<p class="say" role="status"></p><p class="act"><button class="go" type="button">Check</button></p></div>
+</section>
+
+<section class="step" data-step="water" hidden>
+<div class="brief">
+<h1 class="task">Count the water</h1>
+<p>The lower sand is full of salt water, so it is your ruler. The upper sand is the same rock with something else in it.</p>
+<p>The blue lines show what a rock with your settings would read. <b>Move the sliders until the blue lands on the black.</b> Set the room first.</p>
+</div>
+<div class="desk">
+<div class="dial"><label for="pores">Room in the rock, or porosity</label><output for="pores"></output><input type="range" id="pores" min="5" max="35" value="12"></div>
+<div class="dial"><label for="wet">Water in that room, upper sand</label><output for="wet"></output><input type="range" id="wet" min="10" max="100" step="2" value="100"></div>
+<p class="say" role="status"></p><p class="act" hidden><a class="go" href="#well-1">Go to the first well</a></p></div>
+</section>
+
+<section class="step" data-step="well" hidden>
+<div class="brief">
+<h1 class="task"></h1>
+<p class="intro"></p>
+<p class="tip"></p>
+</div>
+<div class="desk">
+<div class="before">
+<ol class="rack"></ol>
+<p class="act"><button class="go shoot" type="button">Shoot</button> <button class="plug" type="button">Plug the well</button></p>
+<p class="rival" role="status"></p>
+</div>
+<div class="after" hidden>
+<div class="score" tabindex="-1"></div>
+<div class="why"></div>
+<p class="act"><a class="go next">Next well</a> <button class="copy" type="button">Copy a link to this well</button></p>
+<p class="total"></p>
+</div>
+</div>
+</section>
+
+<details class="notes">
+<summary>Field notes: how to tell the rocks apart</summary>
+<ul>
+<li data-kind="shale"><b>Shale</b> Gamma high. Density and neutron far apart, with neutron at the left.</li>
+<li data-kind="water"><b>Water sand</b> Gamma low, and the lowest resistivity of any clean sand in the well. Your ruler.</li>
+<li data-kind="oil"><b>Oil sand</b> At least four times the resistivity of the water sand. Density and neutron run together.</li>
+<li data-kind="gas"><b>Gas sand</b> Like an oil sand, but density and neutron cross.</li>
+<li data-kind="tight"><b>Tight rock</b> High resistivity with both porosity lines at the right. It has no room, so nothing flows.</li>
+<li data-kind="coal"><b>Coal</b> High resistivity with both porosity lines off the left edge. Coal is light and full of hydrogen, and it fools both tools.</li>
+<li data-kind="hot"><b>Hot sand</b> Gamma as high as shale, from radioactive minerals such as feldspar. Density and neutron run together, which shale doesn’t do.</li>
+<li data-kind="shaly"><b>Shaly sand</b> Sand with clay in it. Each curve sits partway toward shale, and it can still pay.</li>
+</ul>
+</details>
+
+<section class="about">
+<h2>How it works</h2>
+<div>
+<p>The wells are invented and the equations are real. Each well is 200 feet of made-up rock. The code works out what each tool would read in it, with resistivity from the rule that G. E. Archie of Shell <a href="https://doi.org/10.2118/942054-G">published in 1942</a>. Then it blurs the curves the way a tool does and adds noise.</p>
+<p>The network is small, with 171 weights. Before each well it trains in your browser on the lessons and on the wells before that one. It reads one foot at a time and can’t hold one sand up against another, which is your edge.</p>
+<p>The game leaves out damaged hole, drilling mud that soaks into the rock, limestone, and the arguments between analysts. Don’t use it to pick a real well.</p>
+<p>The Kansas Geological Survey made <a href="https://www.kgs.ku.edu/PRS/ReadRocks/portal.html">a game like this in 2003</a>, as a Java applet that today’s browsers won’t run. Its tutorial is still online and goes deeper.</p>
+<p>Your scores stay in your browser. The <a href="https://github.com/abhinavkohar/well-log-game">code is on GitHub</a>, and I wrote <a href="https://abhinavkohar.github.io/blog/well-log-analysis-game/">a short guide to the four curves</a>. I work at SLB, which sells well logging. Views here are my own, not my employer’s.</p>
+</div>
+</section>
+<noscript><p class="none">The game needs JavaScript. The field notes above work without it.</p></noscript>
+</main>
+
+<script src="rock.js"></script>
+<script src="log.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

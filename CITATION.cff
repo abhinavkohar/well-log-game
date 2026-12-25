@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this game, please cite it as below."
+title: "Pay zone: a game that teaches you to read a well log"
+type: software
+authors:
+  - family-names: Kohar
+    given-names: Abhinav
+    orcid: "https://orcid.org/0009-0004-1672-3198"
+date-released: "2026-12-24"
+url: "https://abhinavkohar.github.io/well-log-game/"
+repository-code: "https://github.com/abhinavkohar/well-log-game"
+license: CC-BY-4.0

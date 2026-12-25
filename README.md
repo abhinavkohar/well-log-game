@@ -54,6 +54,7 @@ Damaged hole, invasion you can see on the log, limestone and dolomite, thin beds
 - log.js: draws the log
 - game.js: the lessons and the wells
 - test.js: the checks
+- LICENSE and CITATION.cff: the terms, and how to cite the game
 
 There is nothing to install or build. Open index.html in a browser. To run the checks, and then the 200 other seeds:
 
@@ -61,6 +62,18 @@ There is nothing to install or build. Open index.html in a browser. To run the c
     node test.js 200
 
 The game keeps your scores in your own browser and sends nothing anywhere. The page loads one font from jsDelivr.
+
+## Use it
+
+You can teach with this game, copy it or change it, at school or at work, as long as you cite it. If you change it, say so. The terms are in the [CC BY 4.0 license](LICENSE).
+
+To cite it:
+
+> Kohar, A. (2026). *Pay zone: a game that teaches you to read a well log*. https://abhinavkohar.github.io/well-log-game/
+
+For BibTeX, press "Cite this repository" at the top of the GitHub page.
+
+© 2026 Abhinav Kohar
 
 ## Sources
 

@@ -80,7 +80,8 @@ svg .clear { paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejo
 
 .about { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr); gap: 1rem 2rem; max-width: 96rem; padding: 4.5rem var(--edge) 6rem; }
 .about h2 { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.2; letter-spacing: -.015em; }
-.about p { max-width: 40rem; }
+.about p { max-width: 40rem; overflow-wrap: anywhere; }
+.about + .about { margin-top: -1.5rem; padding-top: 0; }
 .none { padding: 0 var(--edge) 4rem; }
 
 @media (max-width: 60rem) {
